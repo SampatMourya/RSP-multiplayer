@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RPS Multiplayer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Rock Paper Scissors Multiplayer</h1>
+    <p id="info">Select your move!</p>
+
+    <div class="choices">
+        <button data-move="stone">🪨 Stone</button>
+        <button data-move="paper">📄 Paper</button>
+        <button data-move="scissors">✂️ Scissors</button>
+    </div>
+
+    <p id="roundResult">Waiting for moves...</p>
+    <p id="score">Player 1: 0 | Player 2: 0</p>
+    <button id="reset-btn">Reset</button>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="client.js"></script>
+</body>
+</html>
